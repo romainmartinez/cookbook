@@ -29,7 +29,7 @@
 
 - `jump.lua`: remembers the pane you came from (until the config reloads); `cmd+;` (**Jump Back**) returns to it, and pressing it again toggles back. `jump_to` focuses a block for `lazygit/edit.sh` and `yazi-to-nvim.sh`.
 - `nvim.lua`: finds the session's nvim and defines the palette actions **GitHub Pull Requests in Neovim** and **GitHub Issues in Neovim**, which open the snacks `gh` pickers in it and focus it.
-- `floats.lua`: the lazygit (`ctrl+g`) and yazi (`ctrl+e`) floats.
+- `floats.lua`: the lazygit (`ctrl+g`) and yazi (`ctrl+e`) floats. `lazygit.sh` uses half screen mode at ≤84 columns (iPhone) so the keyboard doesn't squash panels.
 
 ## nvim hand-off
 

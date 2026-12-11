@@ -32,7 +32,7 @@ rex.action({
 	title = "Open Lazygit",
 	category = "Floats",
 	keywords = "git",
-	run = float("lazygit"),
+	run = float(home .. "/.config/rex/lazygit.sh"),
 })
 rex.action({
 	name = "yazi",

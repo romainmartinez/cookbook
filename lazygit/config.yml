@@ -7,6 +7,7 @@ gui:
   scrollHeight: 4
   scrollOffMargin: 4
   portraitModeAutoMinHeight: 0
+  enlargedSideViewLocation: top
   theme:
     unstagedChangesColor:
       - "#db4b4b"
