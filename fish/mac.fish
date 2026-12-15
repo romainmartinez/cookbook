@@ -23,4 +23,4 @@ set -gx SSL_CERT_FILE $CERT_FILE
 set -gx NODE_EXTRA_CA_CERTS $CERT_FILE
 
 # ─── ALIASES ─────────────────────────────────────────────────────────
-alias sysclean='brew update && brew upgrade --yes && brew autoremove && brew cleanup && brew doctor; pi update --extensions'
+alias sysclean='brew update && brew upgrade --greedy-auto-updates && brew autoremove && brew cleanup && brew doctor; pi update --extensions'
