@@ -23,7 +23,6 @@
   "outputPad": 1,
   "editorPaddingX": 0,
   "showHardwareCursor": true,
-  "enableInstallTelemetry": false,
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
   },
