@@ -1,12 +1,5 @@
 local M = {}
 
--- The pane the last jump came from. Lives until the config reloads.
-local back
-
-function M.remember(ctx)
-	back = { session_id = ctx.session_id, block_id = ctx.block_id }
-end
-
 -- Rex.app picks its visible tab itself, so focusing the block on the server isn't enough.
 function M.to(target)
 	local ok, info = pcall(rex.session.describe_block, target)
@@ -17,17 +10,6 @@ function M.to(target)
 	rex.client.queue("session.select", { session_id = target.session_id, window_id = info.block.window_id })
 	return true
 end
-
-rex.action({
-	name = "jump_back",
-	title = "Jump Back",
-	category = "Navigation",
-	run = function(ctx)
-		if back and back.block_id ~= ctx.block_id and M.to(back) then
-			M.remember(ctx)
-		end
-	end,
-})
 
 -- For scripts: rex do -s SESSION jump_to block_id=BLOCK. Errors so the script's && chain stops.
 rex.action({
@@ -40,7 +22,5 @@ rex.action({
 		end
 	end,
 })
-
-rex.bind("cmd+;", "jump_back")
 
 return M

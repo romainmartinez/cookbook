@@ -40,7 +40,7 @@ function M.find(ctx, fg)
 end
 
 -- The server's PATH lacks Homebrew.
-local env = { PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin" }
+local env = { PATH = rex.exec.login_path() }
 
 -- The current buffer's file, or nil when it isn't one on disk.
 function M.file(sock)
@@ -58,8 +58,8 @@ local function snacks_gh(picker)
 			return
 		end
 		rex.exec({ "nvim", "--server", sock, "--remote-send", "<Cmd>lua Snacks.picker." .. picker .. "()<CR>" }, { env = env })
-		if nvim.block_id ~= ctx.block_id and jump.to({ session_id = ctx.session_id, block_id = nvim.block_id }) then
-			jump.remember(ctx)
+		if nvim.block_id ~= ctx.block_id then
+			jump.to({ session_id = ctx.session_id, block_id = nvim.block_id })
 		end
 	end
 end

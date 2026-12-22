@@ -1,4 +1,3 @@
-local jump = require("jump")
 local nvim = require("nvim")
 
 local home = os.getenv("HOME")
@@ -10,7 +9,6 @@ local function float(program, reveal)
 		local command = { program }
 		local sock, block = nvim.find(ctx, fg)
 		if sock then
-			jump.remember(ctx)
 			command = { "env", "NVIM=" .. sock, "REX_NVIM_BLOCK=" .. block.block_id, program }
 			if reveal and block.block_id == ctx.block_id then
 				command[#command + 1] = nvim.file(sock)
