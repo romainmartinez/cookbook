@@ -15,6 +15,8 @@ rex.bind("cmd+left", "com.superlogical.terminal.write", { data = "\1" })
 rex.bind("cmd+right", "com.superlogical.terminal.write", { data = "\5" })
 -- Kitty-encoded super+backspace; ctrl+u would hit Pi's alt-screen halfPageUp instead.
 rex.bind("cmd+backspace", "com.superlogical.terminal.write", { data = "\27[127;9u" })
+-- Kitty-encoded super+z, mapped to undo in pi/keybindings.json.
+rex.bind("cmd+z", "com.superlogical.terminal.write", { data = "\27[122;9u" })
 
 rex.action({
 	name = "session_goto",

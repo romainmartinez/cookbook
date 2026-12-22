@@ -10,5 +10,6 @@
   "tui.editor.cursorLineStart": ["home", "ctrl+home", "ctrl+a", "super+left"],
   "tui.editor.cursorLineEnd": ["end", "ctrl+end", "ctrl+e", "super+right"],
   "tui.editor.deleteToLineStart": ["ctrl+u", "super+backspace"],
-  "tui.editor.deleteToLineEnd": ["ctrl+k", "super+delete"]
+  "tui.editor.deleteToLineEnd": ["ctrl+k", "super+delete"],
+  "tui.editor.undo": ["ctrl+-", "super+z"]
 }
