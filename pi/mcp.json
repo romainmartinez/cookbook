@@ -54,6 +54,11 @@
         "Authorization": "Bearer ${RAYCAST_MCP_TOKEN}"
       },
       "enabled": false
+    },
+    "todoist": {
+      "url": "https://ai.todoist.net/mcp",
+      "description": "Read, create, and update Todoist tasks and projects",
+      "enabled": false
     }
   }
 }
