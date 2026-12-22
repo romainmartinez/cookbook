@@ -94,7 +94,6 @@ Install [brew](https://brew.sh/), then use it to install everything below.
   ln -sfn $CODE_FOLDER/cookbook/rex ~/.config/rex
   ```
 - nvim
-`editors/` kept for reference, but not used in the current setup.
   ```sh
   gh repo clone romainmartinez/lazyvim ~/.config/nvim
   ```
@@ -111,9 +110,9 @@ Install [brew](https://brew.sh/), then use it to install everything below.
 - obsidian
   - add to System Settings > General > Login Items so Sync keeps running
 - todoist
-- karabiner-elements
+- karabiner-elements: move any existing `~/.config/karabiner` aside, then:
   ```sh
-  ln -sfn $CODE_FOLDER/cookbook/karabiner/karabiner.json ~/.config/karabiner/karabiner.json
+  ln -sfn $CODE_FOLDER/cookbook/karabiner ~/.config/karabiner
   ```
 - thaw
 - chrome

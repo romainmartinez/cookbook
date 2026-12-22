@@ -1,11 +1,12 @@
-source (dirname (realpath (status filename)))/base.fish
-
 # ─── PATH ────────────────────────────────────────────────────────────
 fish_add_path /opt/homebrew/bin
 fish_add_path /opt/homebrew/sbin
 
 set -gx PNPM_HOME $HOME/Library/pnpm
 fish_add_path $PNPM_HOME
+
+# must come after Homebrew so ~/.local/bin (gh wrapper) stays first in PATH
+source (dirname (realpath (status filename)))/base.fish
 
 # ─── ENVIRONMENT ─────────────────────────────────────────────────────
 set -gx HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS 1
